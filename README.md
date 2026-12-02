@@ -1,6 +1,6 @@
 # Merhaba 👋 Ben Sevgi
 
-<img align="right" width="160" src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif">
+<img align="right" width="150" src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif">
 
 🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim.  
 🌍 Erasmus ile yurt dışında eğitim hedefliyorum.  
