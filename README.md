@@ -1,21 +1,10 @@
 # Merhaba 👋 Ben Sevgi
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="75%" valign="middle" style="border: none;">
+<img align="right" width="160" src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif">
 
 🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim.  
 🌍 Erasmus ile yurt dışında eğitim hedefliyorum.  
 💻 Yazılım ve programlama alanında kendimi geliştiriyorum.
-
-</td>
-<td width="25%" align="center" valign="middle" style="border: none;">
-
-<img src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif" width="160">
-
-</td>
-</tr>
-</table>
 
 ## 💻 Öğrendiklerim ve Teknolojiler
 
