@@ -9,8 +9,6 @@
 - C  
 - Java  
 - SQL  
-
- 
 - Git ve GitHub  
 
 ---
