@@ -50,8 +50,5 @@
 
 ## 🔗 Bana Ulaşın / Contact
 
-<p>
-  LinkedIn: <a href="https://www.linkedin.com/in/sevgi-surmeli-dev/" target="_blank" rel="noopener noreferrer">sevgi-surmeli-dev</a>
-  <br>
-  GitHub: <a href="https://github.com/sevgisurmeli" target="_blank" rel="noopener noreferrer">sevgisurmeli</a>
-</p>
+- LinkedIn: [https://www.linkedin.com/in/sevgi-surmeli-dev/](https://www.linkedin.com/in/sevgi-surmeli-dev/)
+- GitHub: [https://github.com/sevgisurmeli](https://github.com/sevgisurmeli)
