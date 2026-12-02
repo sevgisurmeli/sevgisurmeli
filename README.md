@@ -53,5 +53,5 @@
 
 ## 🔗 Bana Ulaşın / Contact
 
-- LinkedIn: [https://www.linkedin.com/in/sevgi-surmeli](https://www.linkedin.com/in/sevgi-surmeli)
+- LinkedIn: [sevgi-surmeli-dev](https://www.linkedin.com/in/sevgi-surmeli-dev/)
 - GitHub: [https://github.com/sevgisurmeli](https://github.com/sevgisurmeli)
