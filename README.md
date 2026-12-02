@@ -1,13 +1,21 @@
 # Merhaba 👋 Ben Sevgi
 
-🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim. <br>
-🌍 Erasmus ile yurt dışında eğitim almayı hedefliyorum. <br>
-💻 Yazılım ve programlama alanında kendimi geliştiriyorum.<br>
+<table>
+<tr>
+<td width="75%" valign="top">
 
-<p align="right">
-  <img src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif" width="160">
-</p>
+🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim.  
+🌍 Erasmus ile yurt dışında eğitim hedefliyorum.  
+💻 Yazılım ve programlama alanında kendimi geliştiriyorum.
 
+</td>
+<td width="25%" align="right" valign="top">
+
+<img src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif" width="130">
+
+</td>
+</tr>
+</table>
 
 ## 💻 Öğrendiklerim ve Teknolojiler
 
