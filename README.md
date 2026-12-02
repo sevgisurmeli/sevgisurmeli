@@ -1,66 +1,57 @@
-# Merhaba 👋 Ben Sevgi 
-🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim.                     
-🌍 Erasmus ile yurt dışında eğitim almayı hedefliyorum.  
-💻 Yazılım ve programlama alanında kendimi geliştiriyorum.
+# Merhaba 👋 Ben Sevgi
+
+🎓 İstanbul Gelişim Üniversitesi Bilgisayar Programcılığı öğrencisiyim. <br>
+🌍 Erasmus ile yurt dışında eğitim almayı hedefliyorum. <br>
+💻 Yazılım ve programlama alanında kendimi geliştiriyorum.<br>
+
 <p align="right">
   <img src="https://media.giphy.com/media/10a8AOSeP6Rqfu/giphy.gif" width="160">
 </p>
-## 📚 Şu an Öğreniyorum
-- C  
-- Java  
-- SQL  
-- Git ve GitHub  
+
+
+## 💻 Öğrendiklerim ve Teknolojiler
+
+- **Programlama:** C, Java, C#
+- **Web Teknolojileri:** HTML, CSS, JavaScript
+- **Veritabanı:** SQL & MySQL
+- **Versiyon Kontrol:** Git & GitHub
 
 ---
 
 ## 🎯 Hedeflerim
-- Yazılım alanında kendimi geliştirmek  
-- Gerçek projeler yapmak  
-- İngilizcemi ilerletmek  
-- Erasmus ile yurt dışında eğitim almak  
+
+- Yazılım alanında kendimi geliştirmek
+- Gerçek projeler geliştirmek
+- İngilizcemi ilerletmek
+- Erasmus ile yurt dışında eğitim almak
 
 ---
 
-# Hello 👋 I'm Sevgi 
+# Hello 👋 I'm Sevgi
 
-🎓 Computer Programming student at Istanbul Gelisim University.  
-🌍 I aim to study abroad with Erasmus.  
-💻 I am improving myself in software development and programming.  
+🎓 Computer Programming student at Istanbul Gelisim University.<br>
+🌍 I aim to study abroad through the Erasmus program.<br>
+💻 I am continuously improving my software development skills.<br>
 
----
+## 💻 Technologies & Skills
 
-## 📚 Currently Learning
-- C  
-- Java  
-- SQL  
-- HTML & CSS  
-- JavaScript  
-- Git & GitHub  
+- **Programming:** C, Java, C#
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Database:** SQL & MySQL
+- **Version Control:** Git & GitHub
 
 ---
 
-## 🎯 Goals
-- Improve my programming skills  
-- Build real-world projects  
-- Improve my English  
-- Study abroad with Erasmus  
+## 🎯 My Goals
+
+- Improve my software development skills
+- Build real-world projects
+- Improve my English
+- Study abroad through Erasmus
 
 ---
+
 ## 🔗 Bana Ulaşın / Contact
-- LinkedIn: https://www.linkedin.com/in/sevgi-surmeli  
-- GitHub: https://github.com/sevgisurmeli  
 
-<!--
-**sevgisurmeli/sevgisurmeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: [https://www.linkedin.com/in/sevgi-surmeli](https://www.linkedin.com/in/sevgi-surmeli)
+- GitHub: [https://github.com/sevgisurmeli](https://github.com/sevgisurmeli)
